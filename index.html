@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G D Gardening & Property Services</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f7f2;color:#20382b;line-height:1.6}
+header{background:#173e2c;color:white;padding:22px;text-align:center}
+nav a{color:white;margin:9px;text-decoration:none;display:inline-block}
+.hero{background:linear-gradient(135deg,#173e2c,#49734a);color:white;text-align:center;padding:90px 20px}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.15}
+h2{font-size:32px}
+section{padding:55px 20px;max-width:1100px;margin:auto}
+.button,button{display:inline-block;background:#286342;color:white;padding:14px 24px;border:0;border-radius:7px;text-decoration:none;font-size:16px;cursor:pointer;margin:5px}
+.hero .button{background:#e3edce;color:#173e2c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:white;padding:24px;border-radius:10px;border:1px solid #dce5d8}
+form{background:white;padding:25px;border-radius:12px}
+input:not([type=checkbox]),textarea{width:100%;padding:12px;margin:8px 0 18px;border:1px solid #b9c8b9;border-radius:5px;font:inherit}
+label{display:block}
+.services label{padding:5px}
+footer{background:#173e2c;color:white;text-align:center;padding:25px}
+a{color:#286342}
+</style>
+</head>
+<body>
+<header>
+<strong>G D GARDENING & PROPERTY SERVICES</strong>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Our Services</a>
+<a href="#projects">Our Projects</a>
+<a href="#about">About Us</a>
+<a href="#quote">Free Quote</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<div class="hero" id="home">
+<h1>Transforming Gardens.<br>Improving Properties.</h1>
+<p>Professional gardening and property services across London.</p>
+<p>10+ Years of Experience | Free Quotes</p>
+<a class="button" href="#quote">Request a Free Quote</a>
+<a class="button" href="tel:+447436552902">Call Us</a>
+</div>
+<section id="services">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card">Fencing</div>
+<div class="card">Patios</div>
+<div class="card">Decking</div>
+<div class="card">Artificial Grass (Astro Turf)</div>
+<div class="card">Turfing</div>
+<div class="card">Tree Surgery</div>
+<div class="card">Drainage</div>
+<div class="card">Roofing</div>
+<div class="card">Driveway Refurbishment</div>
+<div class="card">Bathrooms</div>
+<div class="card">Plumbing</div>
+<div class="card">Painting & Decorating</div>
+<div class="card">Floor Screeding</div>
+</div>
+</section>
+<section id="projects">
+<h2>Our Projects</h2>
+<p>Explore our work and garden transformations. Before and after project photographs coming soon.</p>
+</section>
+<section id="about">
+<h2>About Us</h2>
+<p>G D Gardening & Property Services provides gardening, landscaping and property improvement services throughout London. With over 10 years of experience, we focus on quality workmanship, attention to detail and practical solutions for your property.</p>
+<p>Contact us today for a free, no-obligation quote.</p>
+</section>
+<section id="quote">
+<h2>Request a Free Quote</h2>
+<form action="https://formsubmit.co/gheorghedregan@yahoo.com" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="New website quote request">
+<label>Full Name
+<input name="name" required>
+</label>
+<label>Phone Number
+<input type="tel" name="phone" required>
+</label>
+<label>Email Address
+<input type="email" name="email" required>
+</label>
+<label>Property Address / Postcode
+<input name="address" required>
+</label>
+<p>Select the services you need:</p>
+<div class="grid services">
+<label><input type="checkbox" name="services[]" value="Fencing"> Fencing</label>
+<label><input type="checkbox" name="services[]" value="Patios"> Patios</label>
+<label><input type="checkbox" name="services[]" value="Decking"> Decking</label>
+<label><input type="checkbox" name="services[]" value="Artificial Grass"> Artificial Grass</label>
+<label><input type="checkbox" name="services[]" value="Turfing"> Turfing</label>
+<label><input type="checkbox" name="services[]" value="Tree Surgery"> Tree Surgery</label>
+<label><input type="checkbox" name="services[]" value="Drainage"> Drainage</label>
+<label><input type="checkbox" name="services[]" value="Roofing"> Roofing</label>
+<label><input type="checkbox" name="services[]" value="Driveway Refurbishment"> Driveway Refurbishment</label>
+<label><input type="checkbox" name="services[]" value="Bathrooms"> Bathrooms</label>
+<label><input type="checkbox" name="services[]" value="Plumbing"> Plumbing</label>
+<label><input type="checkbox" name="services[]" value="Painting and Decorating"> Painting & Decorating</label>
+<label><input type="checkbox" name="services[]" value="Floor Screeding"> Floor Screeding</label>
+</div>
+<label>Tell us about your project
+<textarea name="description" rows="5" required></textarea>
+</label>
+<label>Preferred Start Date (optional)
+<input type="date" name="start_date">
+</label>
+<label>Upload a Photo (optional)
+<input type="file" name="attachment" accept="image/*">
+</label>
+<button type="submit">Send Quote Request</button>
+</form>
+</section>
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Serving London and surrounding areas.</p>
+<p>Phone: <a href="tel:+447436552902">07436 552902</a></p>
+<p>Email: <a href="mailto:gheorghedregan@yahoo.com">gheorghedregan@yahoo.com</a></p>
+<a class="button" href="https://wa.me/447436552902">Contact Us on WhatsApp</a>
+<a class="button" href="tel:+447436552902">Call Now</a>
+</section>
+<footer>
+G D Gardening & Property Services<br>
+All Rights Reserved.
+</footer>
+</body>
+</html>
